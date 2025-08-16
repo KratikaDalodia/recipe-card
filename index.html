@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recipe Card - Chocolate Cake</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <main class="recipe-container">
+        <article class="recipe-card">
+            <!-- Header Section -->
+            <header class="recipe-header">
+                <h1 class="recipe-title">Delightful Chocolate Cake</h1>
+                <div class="recipe-meta">
+                    <div class="meta-item">
+                        <span class="meta-label">Prep Time:</span>
+                        <span class="meta-value" id="prep-time">30 minutes</span>
+                    </div>
+                    <div class="meta-item">
+                        <span class="meta-label">Serves:</span>
+                        <span class="meta-value">8 people</span>
+                    </div>
+                </div>
+            </header>
+
+            <!-- Image Section -->
+            <section class="recipe-image-section">
+                <div class="image-container">
+                    <img src="https://images.unsplash.com/photo-1605807646983-377bc5a76493?q=80&w=1024&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" 
+                         alt="Delicious chocolate cake" 
+                         class="recipe-image">
+                </div>
+            </section>
+
+            <!-- Timer Display -->
+            <section class="timer-section" id="timer-section">
+                <div class="timer-display">
+                    <span class="timer-label">Time Remaining:</span>
+                    <span class="timer-value" id="timer-display">30:00</span>
+                </div>
+                <div class="timer-message" id="timer-message"></div>
+            </section>
+
+            <!-- Progress Bar -->
+            <section class="progress-section" id="progress-section">
+                <div class="progress-bar-container">
+                    <div class="progress-bar" id="progress-bar"></div>
+                </div>
+                <div class="progress-text">
+                    <span id="current-step">0</span> of <span id="total-steps">5</span> steps completed
+                </div>
+            </section>
+
+            <!-- Ingredients Section -->
+            <section class="ingredients-section">
+                <div class="section-header">
+                    <h2>Ingredients</h2>
+                    <button class="toggle-btn" id="ingredients-toggle">Hide Ingredients</button>
+                </div>
+                <ul class="ingredients-list" id="ingredients-list">
+                    <li class="ingredient-item">2 cups all-purpose flour</li>
+                    <li class="ingredient-item">2 cups granulated sugar</li>
+                    <li class="ingredient-item">3/4 cup unsweetened cocoa powder</li>
+                    <li class="ingredient-item">2 tsp baking soda</li>
+                    <li class="ingredient-item">1 tsp baking powder</li>
+                    <li class="ingredient-item">1 tsp salt</li>
+                    <li class="ingredient-item">2 large eggs</li>
+                    <li class="ingredient-item">1 cup buttermilk</li>
+                    <li class="ingredient-item">1/2 cup vegetable oil</li>
+                    <li class="ingredient-item">2 tsp vanilla extract</li>
+                    <li class="ingredient-item">1 cup hot coffee</li>
+                </ul>
+            </section>
+
+            <!-- Instructions Section -->
+            <section class="instructions-section">
+                <div class="section-header">
+                    <h2>Instructions</h2>
+                    <button class="action-btn" id="start-cooking-btn">Start Cooking</button>
+                </div>
+                <ol class="instructions-list" id="instructions-list">
+                    <li class="instruction-step" >
+                        <div class="step-content" data-step="1">
+                            <strong>Prepare the oven and pan:</strong> Preheat oven to 350°F (175°C). Grease and flour two 9-inch round cake pans.
+                        </div>
+                    </li>
+                    <li class="instruction-step" data-step="2">
+                        <div class="step-content">
+                            <strong>Mix dry ingredients:</strong> In a large bowl, whisk together flour, sugar, cocoa powder, baking soda, baking powder, and salt.
+                        </div>
+                    </li>
+                    <li class="instruction-step" data-step="3">
+                        <div class="step-content">
+                            <strong>Combine wet ingredients:</strong> In another bowl, beat eggs, then mix in buttermilk, oil, and vanilla extract.
+                        </div>
+                    </li>
+                    <li class="instruction-step" data-step="4">
+                        <div class="step-content">
+                            <strong>Make the batter:</strong> Gradually add wet ingredients to dry ingredients, mixing until just combined. Slowly stir in hot coffee until smooth.
+                        </div>
+                    </li>
+                    <li class="instruction-step" data-step="5">
+                        <div class="step-content">
+                            <strong>Bake and cool:</strong> Divide batter between prepared pans. Bake for 28-32 minutes until a toothpick comes out clean. Cool completely before frosting.
+                        </div>
+                    </li>
+                </ol>
+                <button class="action-btn" id="next-step-btn" disabled>Next Step</button>
+            </section>
+        </article>
+    </main>
+    <script src="./main.js"></script>
+</body>
+</html>
